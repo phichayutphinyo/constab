@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the preprint below."
+title: "CONSTAB code supplement"
+abstract: >-
+  Code for a comparison of seven ways of representing continuous predictors,
+  evaluated for prediction stability across five development sample sizes: a
+  cohort simulator, the seven modelling strategies, the bootstrap batch that
+  scores them, and the step that turns the results into a data frame.
+type: software
+license: MIT
+authors:
+  - name: "The CONSTAB study authors"
+preferred-citation:
+  type: article
+  title: >-
+    Influence of continuous predictor modelling methods on prediction stability
+    in clinical prediction model development: an empirical comparison using real
+    clinical data
+  authors:
+    - name: "The CONSTAB study authors"
+  year: 2026
+  identifiers:
+    - type: doi
+      value: 10.48550/arXiv.2606.07052
+      description: preprint
+  url: "https://arxiv.org/abs/2606.07052"
+  notes: >-
+    A preprint. The study is under peer review; this record will be updated if
+    and when a journal version appears. See the preprint for the author list
+    and the corresponding author.

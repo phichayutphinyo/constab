@@ -1,0 +1,14 @@
+path,bytes,sha256_16,reason
+.gitignore,344,081ba22225a7f48e,written for this repository
+CITATION.cff,1139,15832d56aa9cd379,written for this repository
+LICENSE,1082,e3050fbc9376dc31,written for this repository
+R/simulate_cohort.R,8236,1b096c22e286d140,written for this repository
+R/strategies.R,14332,d26b3e6a274243b6,"six of the seven modelling strategies, the data preparation they share, and the metrics: MAPE, AUC, calibration slope and CITL"
+R/strategies_rcs.R,3904,c5edbd4e29212755,"the restricted cubic spline strategy, with the fallback used when a sample has too few distinct values to place the knots"
+R/strategies_xgb.R,3723,3afcae8c8fb0fc45,the gradient boosting strategy as fitted for the reported results
+R/strategies_xgb_tuned.R,8147,ae2f5ebf609f8a9c,a tuned boosting variant the batch also fits; its results are not reported in the article
+README.md,8929,0552fc0452334773,written for this repository
+collect_results.R,5347,17e40756de12f64c,written for this repository
+config.R,2453,8d9252f60b2a476a,written for this repository
+run_all_tasks.R,3325,6b76e2f257b65168,written for this repository
+run_one_task.R,18494,0da448f0913849d4,"one task: draw a development sample, fit one strategy, bootstrap inside it, and score every fit"
